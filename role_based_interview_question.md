@@ -1,6 +1,6 @@
 # Role-Specific Cybersecurity Interview Questions (50 Questions with Answers)
 
-> Format follows `Role_Specific_Depth.md`: organized by track (SOC/Blue Team, Red Team/Pentest, Cloud Security, GRC), with **Question + Answer** structure. Each track includes scenario-based questions commonly asked in 3–10 years experience interviews.
+
 
 ---
 
